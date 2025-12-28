@@ -74,7 +74,7 @@ class _ButtonsOfLogicPageState extends State<ButtonsOfLogicPage> {
       barrierDismissible: false,
       builder: (context) => AlertDialog(
         title: const Text("Tombol Dinonaktifkan"),
-        content: const Text("Riwayat 0 teelah mencapai 3 kali. Tombol +1 dan -1 dinonaktifkan."),
+        content: const Text("Riwayat 0 telah mencapai 3 kali. Tombol +1 dan -1 dinonaktifkan."),
         actions: [
           TextButton(
             onPressed: () => Navigator.of(context).pop(),
